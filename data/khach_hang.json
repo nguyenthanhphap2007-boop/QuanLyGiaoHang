@@ -1,0 +1,62 @@
+[
+  {
+    "ma_khach_hang": "KH001",
+    "ten_khach_hang": "Nguyễn Văn An",
+    "so_dien_thoai": "0901234501",
+    "dia_chi": "Hà Nội"
+  },
+  {
+    "ma_khach_hang": "KH002",
+    "ten_khach_hang": "Trần Thị Bình",
+    "so_dien_thoai": "0901234502",
+    "dia_chi": "TP HCM"
+  },
+  {
+    "ma_khach_hang": "KH003",
+    "ten_khach_hang": "Lê Quang Cường",
+    "so_dien_thoai": "0901234503",
+    "dia_chi": "Đà Nẵng"
+  },
+  {
+    "ma_khach_hang": "KH004",
+    "ten_khach_hang": "Phạm Thùy Dung",
+    "so_dien_thoai": "0901234504",
+    "dia_chi": "Cần Thơ"
+  },
+  {
+    "ma_khach_hang": "KH005",
+    "ten_khach_hang": "Vũ Anh Đức",
+    "so_dien_thoai": "0901234505",
+    "dia_chi": "Hải Phòng"
+  },
+  {
+    "ma_khach_hang": "KH006",
+    "ten_khach_hang": "Hoàng Khắc Em",
+    "so_dien_thoai": "0901234506",
+    "dia_chi": "Bình Dương"
+  },
+  {
+    "ma_khach_hang": "KH007",
+    "ten_khach_hang": "Đinh Bích Hà",
+    "so_dien_thoai": "0901234507",
+    "dia_chi": "Đồng Nai"
+  },
+  {
+    "ma_khach_hang": "KH008",
+    "ten_khach_hang": "Bùi Xuân Hải",
+    "so_dien_thoai": "0901234508",
+    "dia_chi": "Bà Rịa"
+  },
+  {
+    "ma_khach_hang": "KH009",
+    "ten_khach_hang": "Ngô Mai Lan",
+    "so_dien_thoai": "0901234509",
+    "dia_chi": "Lâm Đồng"
+  },
+  {
+    "ma_khach_hang": "KH010",
+    "ten_khach_hang": "Đoàn Thanh Kiên",
+    "so_dien_thoai": "0901234510",
+    "dia_chi": "Khánh Hòa"
+  }
+]

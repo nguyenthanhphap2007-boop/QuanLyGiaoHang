@@ -1,0 +1,302 @@
+[
+    {
+        "ma_khach_hang": "KH001",
+        "ten_khach_hang": "Lê Nhã Hòa",
+        "so_dien_thoai": "0975761000",
+        "dia_chi": "Đà Nẵng"
+    },
+    {
+        "ma_khach_hang": "KH002",
+        "ten_khach_hang": "Phạm Nhã Văn",
+        "so_dien_thoai": "0967154625",
+        "dia_chi": "Tây Ninh"
+    },
+    {
+        "ma_khach_hang": "KH003",
+        "ten_khach_hang": "Lê Ái Anh",
+        "so_dien_thoai": "0927973229",
+        "dia_chi": "Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH004",
+        "ten_khach_hang": "Vũ Ngọc Ngữ",
+        "so_dien_thoai": "0997977154",
+        "dia_chi": "Cà Mau"
+    },
+    {
+        "ma_khach_hang": "KH005",
+        "ten_khach_hang": "Lê Phương Long",
+        "so_dien_thoai": "0956607621",
+        "dia_chi": "Khánh Hòa"
+    },
+    {
+        "ma_khach_hang": "KH006",
+        "ten_khach_hang": "Lý Duy Kiệt",
+        "so_dien_thoai": "0994388304",
+        "dia_chi": "Hà Nội"
+    },
+    {
+        "ma_khach_hang": "KH007",
+        "ten_khach_hang": "Hoàng Vân Đức",
+        "so_dien_thoai": "0945097129",
+        "dia_chi": "Tây Ninh"
+    },
+    {
+        "ma_khach_hang": "KH008",
+        "ten_khach_hang": "Nguyễn Nhã Long",
+        "so_dien_thoai": "0947633168",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH009",
+        "ten_khach_hang": "Huỳnh Duy Bách",
+        "so_dien_thoai": "0945954100",
+        "dia_chi": "Tuyên Quang"
+    },
+    {
+        "ma_khach_hang": "KH010",
+        "ten_khach_hang": "Trần Bảo Khôi",
+        "so_dien_thoai": "0915802858",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH011",
+        "ten_khach_hang": "Nguyễn Phương Quân",
+        "so_dien_thoai": "0951078252",
+        "dia_chi": "Tây Ninh"
+    },
+    {
+        "ma_khach_hang": "KH012",
+        "ten_khach_hang": "Vũ Hải Văn",
+        "so_dien_thoai": "0928871678",
+        "dia_chi": "Đồng Nai"
+    },
+    {
+        "ma_khach_hang": "KH013",
+        "ten_khach_hang": "Vũ Ái Nam",
+        "so_dien_thoai": "0931101919",
+        "dia_chi": "Quảng Trị"
+    },
+    {
+        "ma_khach_hang": "KH014",
+        "ten_khach_hang": "Phan An Phúc",
+        "so_dien_thoai": "0958695799",
+        "dia_chi": "Khánh Hòa"
+    },
+    {
+        "ma_khach_hang": "KH015",
+        "ten_khach_hang": "Lê Hải Hòa",
+        "so_dien_thoai": "0917556329",
+        "dia_chi": "Hà Nội"
+    },
+    {
+        "ma_khach_hang": "KH016",
+        "ten_khach_hang": "Lý Như Phúc",
+        "so_dien_thoai": "0974396237",
+        "dia_chi": "Cần Thơ"
+    },
+    {
+        "ma_khach_hang": "KH017",
+        "ten_khach_hang": "Huỳnh An Hiền",
+        "so_dien_thoai": "0937603256",
+        "dia_chi": "Đà Nẵng"
+    },
+    {
+        "ma_khach_hang": "KH018",
+        "ten_khach_hang": "Vũ Phong Kiệt",
+        "so_dien_thoai": "0952454572",
+        "dia_chi": "Hồ Chí Minh"
+    },
+    {
+        "ma_khach_hang": "KH019",
+        "ten_khach_hang": "Lê Phong Hòa",
+        "so_dien_thoai": "0970518283",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH020",
+        "ten_khach_hang": "Trần Khánh Dũng",
+        "so_dien_thoai": "0969941348",
+        "dia_chi": "Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH021",
+        "ten_khach_hang": "Võ Phương Dũng",
+        "so_dien_thoai": "0960737773",
+        "dia_chi": "BìnhDương"
+    },
+    {
+        "ma_khach_hang": "KH022",
+        "ten_khach_hang": "Lê Như Chiến",
+        "so_dien_thoai": "0934459842",
+        "dia_chi": "Hồ Chí Minh"
+    },
+    {
+        "ma_khach_hang": "KH023",
+        "ten_khach_hang": "Lê Hải Kiên",
+        "so_dien_thoai": "0928762202",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH024",
+        "ten_khach_hang": "Lý Duy Chiến",
+        "so_dien_thoai": "0954033829",
+        "dia_chi": "Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH025",
+        "ten_khach_hang": "Lý An Ngữ",
+        "so_dien_thoai": "0965541353",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH026",
+        "ten_khach_hang": "Trần Hoàng Bách",
+        "so_dien_thoai": "0988908032",
+        "dia_chi": "Cần Thơ"
+    },
+    {
+        "ma_khach_hang": "KH027",
+        "ten_khach_hang": "Phan Phương Kiên",
+        "so_dien_thoai": "0941803541",
+        "dia_chi": "Đà Nẵng"
+    },
+    {
+        "ma_khach_hang": "KH028",
+        "ten_khach_hang": "Lý Minh Văn",
+        "so_dien_thoai": "0934012841",
+        "dia_chi": "Sơn La"
+    },
+    {
+        "ma_khach_hang": "KH029",
+        "ten_khach_hang": "Võ Thiện Hòa",
+        "so_dien_thoai": "0984405969",
+        "dia_chi": "Thanh Hóa"
+    },
+    {
+        "ma_khach_hang": "KH030",
+        "ten_khach_hang": "Phạm Khánh Bách",
+        "so_dien_thoai": "0989184132",
+        "dia_chi": "BìnhDương"
+    },
+    {
+        "ma_khach_hang": "KH031",
+        "ten_khach_hang": "Trần An Ngữ",
+        "so_dien_thoai": "0977357487",
+        "dia_chi": "Hải Phòng"
+    },
+    {
+        "ma_khach_hang": "KH032",
+        "ten_khach_hang": "Huỳnh Quang Khánh",
+        "so_dien_thoai": "0961895153",
+        "dia_chi": "Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH033",
+        "ten_khach_hang": "Nguyễn Như Đức",
+        "so_dien_thoai": "0969739359",
+        "dia_chi": "Khánh Hòa"
+    },
+    {
+        "ma_khach_hang": "KH034",
+        "ten_khach_hang": "Phan Hoàng Nam",
+        "so_dien_thoai": "0942336569",
+        "dia_chi": "Cà Mau"
+    },
+    {
+        "ma_khach_hang": "KH035",
+        "ten_khach_hang": "Phạm Linh Pháp",
+        "so_dien_thoai": "0975762789",
+        "dia_chi": "Tây Ninh"
+    },
+    {
+        "ma_khach_hang": "KH036",
+        "ten_khach_hang": "Võ Tuấn Bách",
+        "so_dien_thoai": "0918358704",
+        "dia_chi": "Sơn La"
+    },
+    {
+        "ma_khach_hang": "KH037",
+        "ten_khach_hang": "Trần Minh Kiệt",
+        "so_dien_thoai": "0959047139",
+        "dia_chi": "Đồng Nai"
+    },
+    {
+        "ma_khach_hang": "KH038",
+        "ten_khach_hang": "Lê Nhã Khôi",
+        "so_dien_thoai": "0911417473",
+        "dia_chi": "Đồng Nai"
+    },
+    {
+        "ma_khach_hang": "KH039",
+        "ten_khach_hang": "Lê Đức Văn",
+        "so_dien_thoai": "0936991872",
+        "dia_chi": "Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH040",
+        "ten_khach_hang": "Phạm Minh Long",
+        "so_dien_thoai": "0986050475",
+        "dia_chi": "Đà Nẵng"
+    },
+    {
+        "ma_khach_hang": "KH041",
+        "ten_khach_hang": "Lý Hoàng Toàn",
+        "so_dien_thoai": "0967400536",
+        "dia_chi": "Tuyên Quang"
+    },
+    {
+        "ma_khach_hang": "KH042",
+        "ten_khach_hang": "Lý Duy Khôi",
+        "so_dien_thoai": "0955813719",
+        "dia_chi": "Thái Nguyên"
+    },
+    {
+        "ma_khach_hang": "KH043",
+        "ten_khach_hang": "Võ Nhã Hòa",
+        "so_dien_thoai": "0985984653",
+        "dia_chi": "Hải Phòng"
+    },
+    {
+        "ma_khach_hang": "KH044",
+        "ten_khach_hang": "Nguyễn Vân Chiến",
+        "so_dien_thoai": "0984478282",
+        "dia_chi": "Cần Thơ"
+    },
+    {
+        "ma_khach_hang": "KH045",
+        "ten_khach_hang": "Võ Minh Anh",
+        "so_dien_thoai": "0968848061",
+        "dia_chi": "Thái Nguyên"
+    },
+    {
+        "ma_khach_hang": "KH046",
+        "ten_khach_hang": "Hoàng Thảo Long",
+        "so_dien_thoai": "0969324831",
+        "dia_chi": "BìnhDương"
+    },
+    {
+        "ma_khach_hang": "KH047",
+        "ten_khach_hang": "Vũ Bảo Phúc",
+        "so_dien_thoai": "0979830293",
+        "dia_chi": "Hải Phòng"
+    },
+    {
+        "ma_khach_hang": "KH048",
+        "ten_khach_hang": "Huỳnh An Anh",
+        "so_dien_thoai": "0935680388",
+        "dia_chi": "Quảng Trị"
+    },
+    {
+        "ma_khach_hang": "KH049",
+        "ten_khach_hang": "Huỳnh Hoàng Long",
+        "so_dien_thoai": "0953825512",
+        "dia_chi": "Tây Ninh"
+    },
+    {
+        "ma_khach_hang": "KH050",
+        "ten_khach_hang": "Lý Đức Tuấn",
+        "so_dien_thoai": "0956548385",
+        "dia_chi": "Vũng Tàu"
+    }
+]
