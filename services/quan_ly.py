@@ -11,7 +11,9 @@ from models.entities import (
     NhanVienGiaoHang,
     ChiTietDonHang,
     DonHang,
-    TrangThai
+    TrangThai,
+    QuyenTruyCap,
+    TaiKhoan
 )
 
 class HeThongQuanLy:
@@ -23,6 +25,7 @@ class HeThongQuanLy:
         self.__danh_sach_nhan_vien: list[NhanVienGiaoHang] = []
         self.__danh_sach_khach_hang: list[KhachHang] = []
         self.__danh_sach_san_pham: list[SanPham] = []
+        self.__danh_sach_tai_khoan : list[TaiKhoan] = []
 
         try:
             self.tai_du_lieu_len()
@@ -45,6 +48,10 @@ class HeThongQuanLy:
     def danh_sach_san_pham(self):
         return list(self.__danh_sach_san_pham)
 
+    @property
+    def danh_sach_tai_khoan(self):
+        return list(self.__danh_sach_tai_khoan)
+
     def lay_duong_dan_file(self, ten_file_goc):
         file_out = f"{self.db_folder}/{ten_file_goc}_out.json"
         file_goc = f"{self.db_folder}/{ten_file_goc}.json"
@@ -63,6 +70,7 @@ class HeThongQuanLy:
         DuLieu.ghi_file_json([sp.to_dict() for sp in self.__danh_sach_san_pham], f"{self.db_folder}/san_pham_out.json")
         DuLieu.ghi_file_json([nv.to_dict() for nv in self.__danh_sach_nhan_vien], f"{self.db_folder}/nhan_vien_out.json")
         DuLieu.ghi_file_json([dh.to_dict() for dh in self.__danh_sach_don_hang], f"{self.db_folder}/don_hang_out.json")
+        DuLieu.ghi_file_json([tk.to_dict() for tk in self.__danh_sach_tai_khoan],f"{self.db_folder}/tai_khoan_out.json")
 
     def tai_du_lieu_len(self):
         try:
@@ -70,6 +78,7 @@ class HeThongQuanLy:
             self.__danh_sach_khach_hang.clear()
             self.__danh_sach_nhan_vien.clear()
             self.__danh_sach_san_pham.clear()
+            self.__danh_sach_tai_khoan.clear()
 
             # 1. KhachHang
             for kh in self.doc_danh_sach("khach_hang"):
@@ -117,8 +126,42 @@ class HeThongQuanLy:
                     dh_moi.khoi_phuc_nhan_vien(nv)
                 self.__danh_sach_don_hang.append(dh_moi)
 
+            # TaiKhoan
+            for tk in self.doc_danh_sach("tai_khoan"):
+                self.__danh_sach_tai_khoan.append(TaiKhoan(tk["ten_tai_khoan"],tk["mat_khau"],tk["quyen_truy_cap"]))
+            if not self.__danh_sach_tai_khoan:
+                self.__danh_sach_tai_khoan.append("Pháp","Thanh@132phap",QuyenTruyCap.ADMIN)
+
         except (KeyError, TypeError, AttributeError) as e:
             raise ValueError(f"[!] Lỗi: Dữ liệu trong file bị thiếu hoặc sai trường dữ liệu ({type(e).__name__}: {e})")
+
+    # hàm xác thực tài khoản đăng nhập
+    def dang_nhap(self,ten_tai_khoan:str,mat_khau:str)->TaiKhoan:
+        for tk in self.__danh_sach_tai_khoan:
+            if tk.ten_dang_nhap == ten_tai_khoan and tk.mat_khau == mat_khau:
+                return tk 
+        raise ValueError("[!] Lỗi : tên tài khoản hoặc mật khẩu bị sai ")
+
+    # hàm thay đổi mật khẩu 
+    def thay_doi_mat_khau(self,ten_tai_khoan:str,mat_khau_cu:str,mat_khau_moi:str)->str:
+        tk_can_doi = None
+        for tk in self.__danh_sach_tai_khoan:
+            if tk.ten_dang_nhap == ten_tai_khoan:
+                tk_can_doi = tk
+                break
+        if tk_can_doi is None:
+            raise ValueError("[!] Lỗi : tài khoản không tồn tại")
+
+        # kiểm tra mật khẩu cũ
+        if tk_can_doi.mat_khau != mat_khau_cu:
+            raise ValueError("[!] Lỗi : mật khẩu không trùng khớp")
+        tk_can_doi.mat_khau = mat_khau_moi
+        self.luu_du_lieu()
+
+        return "[->] Thay đổi mật khẩu thành công"
+
+
+        
 
     def them_don_hang(self, don_hang: DonHang) -> str:
         if don_hang.khach_hang not in self.danh_sach_khach_hang:

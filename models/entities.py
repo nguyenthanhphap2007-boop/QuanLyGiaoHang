@@ -11,7 +11,8 @@ from config import (
     TY_LE_BAO_HIEM,
     TEN_DAC_TINH,
     dinh_dang_tien,
-    dinh_dang_thoi_gian
+    dinh_dang_thoi_gian,
+    la_mat_khau_hop_le
 )
 
 # ================= TRẠNG THÁI =================
@@ -506,3 +507,49 @@ class DonHang:
             f"  Lịch sử cập nhật:\n"
             f"{lich_su}"
         )
+
+#=========================== TÀI KHOẢN ===========================
+class QuyenTruyCap(str,Enum):
+    ADMIN = "Quản trị viên"
+    NHAN_VIEN = "Nhân viên"
+
+class TaiKhoan:
+    def __init__(self,ten_dang_nhap:str,mat_khau:str,quyen_truy_cap : str = QuyenTruyCap.NHAN_VIEN):
+        if not isinstance(ten_dang_nhap,str) or isinstance(ten_dang_nhap,bool) or not ten_dang_nhap.strip():
+            raise ValueError("[!] Lỗi : tên tài khoảng phải là một chuỗi và không được để trống")
+        if not isinstance(mat_khau,str) or isinstance(mat_khau,bool) or not la_mat_khau_hop_le(mat_khau):
+            raise ValueError("[!] Lỗi : mật khẩu tài khoản không hợp lệ")
+        self.__ten_dang_nhap = ten_dang_nhap.strip()
+        self.mat_khau = mat_khau.strip()
+        self.__quyen_truy_cap = QuyenTruyCap(quyen_truy_cap)
+
+    # property cho tên đăng nhập tài khoản
+    @property
+    def ten_dang_nhap(self):
+        return self.__ten_dang_nhap
+
+    #property cho mật khẩu
+    @property
+    def mat_khau(self):
+        return self.__mat_khau
+    @mat_khau.setter 
+    def mat_khau(self,mat_khau_moi:str):
+        if la_mat_khau_hop_le(mat_khau_moi):
+            self.__mat_khau = mat_khau_moi
+
+
+    #property cho quyền truy cập
+    @property
+    def quyen_truy_cap(self):
+        return self.__quyen_truy_cap
+
+    def to_dict(self):
+        return {
+            "ten_dang_nhap" : self.__ten_dang_nhap,
+            "mat_khau" : self.__mat_khau,
+            "quyen_truy_cap":self.__quyen_truy_cap.value
+        }
+
+    
+
+        

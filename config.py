@@ -2,6 +2,7 @@
 Các hằng số và hàm bổ trợ chung cho toàn bộ dự án
 """
 from datetime import datetime
+import re
 # ================= CÁC HẰNG SỐ =================
 PHI_MOI_KG   = 5_000
 PHI_MOI_KM   = 2_000
@@ -63,3 +64,33 @@ def dinh_dang_tien(so_tien: float) -> str:
 
 def dinh_dang_thoi_gian(thoi_gian) -> str:
     return thoi_gian.strftime("%d/%m/%Y %H:%M")   # 2026-10-18T08:30:00 -> 18/10/2026 08:30
+
+def la_mat_khau_hop_le(mat_khau:str)->bool:
+    mat_khau = mat_khau.strip()
+    if mat_khau == "":
+        raise ValueError("[!] Lỗi : mật khẩu không được để trống")
+        
+    if len(mat_khau) < 8 or len(mat_khau) > 26 :
+        raise ValueError("[!] Lỗi : mật khẩu phải có độ dài tối thiểu là 8 ký tự và tối đa là 26 ký tự")
+        
+    if re.search(r"\s",mat_khau):
+        raise ValueError("[!] Lỗi : mật khẩu không được chứa khoảng trắng")
+        
+    if ":" in mat_khau :
+        raise ValueError("[!] Lỗi : mật khẩu không được chứa dấu 2 chấm")
+        
+    if mat_khau.startswith("."):
+        raise ValueError("[!] Lỗi : mật khẩu không được bắt đầu bằng dấu '.'")
+        
+    if not re.search(r"[a-z]",mat_khau):
+        raise ValueError("[!] Lỗi : mật khẩu phải chứa ít nhất một ký tự chữ cái")   
+        
+    if not re.search(r"[A-Z]",mat_khau):
+        raise ValueError("[!] Lỗi : mật khẩu phải chứa ít nhất một ký tự viết hoa")
+       
+    if not re.search(r"[!@#$%^&*(){}_\-+|.]",mat_khau):
+        raise ValueError("[!] Lỗi : mật khẩu phải chứa ít nhất một ký tự đặc biệt")
+        
+    return True
+     
+

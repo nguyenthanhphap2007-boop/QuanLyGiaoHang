@@ -3,8 +3,11 @@ import random
 import json
 import os
 from datetime import datetime, timedelta
+import re
+import string
 
 from config import HO_LIST, TEN_DEM_LIST, TEN_LIST, DIA_CHI_LIST, SAN_PHAM_NAME_LIST
+from models.entities import QuyenTruyCap,TaiKhoan
 
 def tao_ten_ngau_nhien():
     return f"{random.choice(HO_LIST)} {random.choice(TEN_DEM_LIST)} {random.choice(TEN_LIST)}"
@@ -96,6 +99,45 @@ def tao_don_hang_ngau_nhien(so_luong=50, ds_kh=None, ds_sp=None, ds_nv=None):
             "lich_su": lich_su
         })
     return ds
+
+def tao_mat_khau_ngau_nhien():
+    print("---------------------- SINH MẬT KHẨU MẠNH NGẪU NHIÊN ------------------------------")
+    try:
+        length = random.randint(8,26)
+        if length < 8  or length > 26 :
+            raise ValueError("[!] Lỗi : độ dài của mật khẩu tối thiểu là 8 và tối đa là 26 ký tự")
+    except ValueError:
+        raise ValueError("[!] Lỗi : vui lòng nhập mật khẩu")
+    ky_tu_dac_biet = ['!','@','#','$','%','^','&','*','(',')','-','+','{','}']
+    ky_tu_chu_cai_viet_hoa = string.ascii_uppercase
+    ky_tu_chu_cai_thuong = string.ascii_lowercase
+    ky_tu_chu_so = string.digits
+
+    upper = random.choice(ky_tu_chu_cai_viet_hoa)
+    lower = random.choice(ky_tu_chu_cai_thuong)
+    digit = random.choice(ky_tu_chu_so)
+    special = random.choice(ky_tu_dac_biet)
+
+    all_char = string.ascii_letters + string.digits + ''.join(ky_tu_dac_biet)
+    cac_ky_tu_con_lai = [random.choice(all_char) for _ in range(length-4)]
+
+    pwd = [upper,lower,digit,special] + cac_ky_tu_con_lai
+    random.shuffle(pwd)
+    pwd =''.join(pwd)
+    print(f"-> Mật khẩu được sinh ra ngẫu nhiên là :{pwd}")
+    return pwd
+
+
+
+def tao_tai_khoan_ngau_nhien(so_luong =10 ):
+    ds = []
+    for _ in range(1,so_luong+1):
+        ten_tai_khoan = random.choice(TEN_LIST)
+        mat_khau = tao_mat_khau_ngau_nhien()
+        quyen_truy_cap = random.choice([QuyenTruyCap.NHAN_VIEN]*9+[QuyenTruyCap.ADMIN]*1)
+        ds.append(TaiKhoan(ten_tai_khoan,mat_khau,quyen_truy_cap).to_dict())
+
+
 
 def tao_du_lieu_mau(thu_muc="data_mau"):
     os.makedirs(thu_muc, exist_ok=True)
