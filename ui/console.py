@@ -1,25 +1,31 @@
 # ui/console.py
 from services.quan_ly import HeThongQuanLy
 from services.mock_data import tao_du_lieu_mau
-from models.entities import TrangThai, ChiTietDonHang, DonHang
+from models.entities import TrangThai, ChiTietDonHang, DonHang, QuyenTruyCap
 
-def menu():
-    print("===================== MENU CHƯƠNG TRÌNH THỰC THI MẪU TRÊN CONSOLE ============================")
+def menu(quyen_hien_tai):
+    print("\n===================== MENU HỆ THỐNG ============================")
     print("1. Thêm một đơn hàng")
-    print("2. Xuất danh sách các đơn hàng đang ở các trạng thái: 'Đang giao','Thành công', 'Hủy đơn','Trả hàng'")
-    print("3. Xuất danh sách các khách hàng")
-    print("4. Xuất danh sách các sản phẩm")
-    print("5. Xuất danh sách các nhân viên")
-    print("6. Thống kê doanh thu")
-    print("7. Thống kê tỷ lệ giao thành công")
-    print("8. Tra cứu tiến độ và lịch sử cập nhật của 1 đơn hàng")
-    print("9. Xóa khách hàng")
-    print("10. Xóa sản phẩm")
-    print("11. Xóa nhân viên")
-    print("12. Xóa đơn hàng (chỉ áp dụng với đơn đã hủy)")
-    print("13. Bật môi trường TEST: Sinh dữ liệu mẫu và chạy")
-    print("14. Bật môi trường THẬT: Khôi phục lại dữ liệu gốc")
-    print("0. Kết thúc hệ thống")
+    print("2. Xuất danh sách đơn hàng theo trạng thái")
+    print("3. Xuất danh sách khách hàng")
+    print("4. Xuất danh sách sản phẩm")
+    print("5. Xuất danh sách nhân viên")
+    print("8. Tra cứu tiến độ và lịch sử đơn hàng")
+    
+    # Chỉ in các menu nhạy cảm nếu là Admin
+    if quyen_hien_tai == QuyenTruyCap.ADMIN:
+        print("--- Chức năng dành riêng cho Quản trị viên ---")
+        print("6. Thống kê doanh thu")
+        print("7. Thống kê tỷ lệ giao thành công")
+        print("9. Xóa khách hàng")
+        print("10. Xóa sản phẩm")
+        print("11. Xóa nhân viên")
+        print("12. Xóa đơn hàng")
+        print("13. Xuất danh sách tài khoản")
+        print("14. Bật môi trường TEST (Sinh dữ liệu random)")
+        print("15. Bật môi trường THẬT (Khôi phục dữ liệu)")
+        
+    print("0. Đăng xuất / Kết thúc hệ thống")
 
 def run_app():
     try:
@@ -30,9 +36,37 @@ def run_app():
         print("[!] Không thể khởi động, hãy kiểm tra lại các file trong thư mục data")
         hs = None
 
+    tai_khoan_hien_tai = None
+    dem = 0 
     while hs is not None:
-        menu()
+        # nếu chưa có tài khoản thì bắt phải đăng nhập tài khoản
+        if tai_khoan_hien_tai is None:
+            if dem>=3:
+                print("\n[!] Lỗi : bạn đã nhập quá 3 lần , hệ thống tự động khóa chương trình")
+                break
+            print("="*50)
+            print("ĐĂNG NHẬP HỆ THỐNG GIAO HÀNG")
+            print("="*50)
+            user = input("Nhập tên tài khoản đănh nhập : ").strip()
+            pwd = input("Nhập mật khẩu tài khoản đăng nhập : ").strip()
+            # kiểm tra xem xem đăng nhập tài khoản có đúng không
+            try:
+                tai_khoan_hien_tai = hs.dang_nhap(user,pwd)
+                print(f"[->] Đã đăng nhập tài khoản thành công với tên đăng nhập là {user}")
+                dem = 0
+            except ValueError as e:
+                print(f"{e}")
+                dem += 1 # 2. Cộng biến đếm ngay khi có lỗi
+                print(f"[*] Cảnh báo: Bạn còn {3 - dem} lần thử.")
+            continue 
+            
+        menu(tai_khoan_hien_tai.quyen_truy_cap)
         chon = input("Vui lòng chọn chức năng bạn muốn thực hiện (0-14): ").strip()
+        chuc_nang_admin = ["6", "9", "10", "11", "12", "13", "14"]
+
+        if chon in chuc_nang_admin and tai_khoan_hien_tai.quyen_truy_cap != QuyenTruyCap.ADMIN:
+            print(f"[!] Lỗi : quyền tài khoản hiện tại là {tai_khoan_hien_tai.quyen_truy_cap.value}, không có quyền thực hiện các chức năng này")
+            continue
         
         if chon == "1":
             print("\n--- THÊM ĐƠN HÀNG MỚI ---")
@@ -188,8 +222,13 @@ def run_app():
                 print(f"[->] Đã xóa thành công đơn hàng {ma_dh} khỏi hệ thống.")
             except ValueError as e:
                 print(e)
+        elif chon =="13":
+            print("\n------ DANH SÁCH TÀI KHOẢN ----------")
+            for tk in hs.danh_sach_tai_khoan:
+                print("-"*37)
+                print(tk.xuat_thong_tin_tai_khoan(),end="")
 
-        elif chon == "13":
+        elif chon == "14":
             print("\n--- CHẠY DỮ LIỆU TẠO BẰNG RANDOM (MÔI TRƯỜNG TEST) ---")
             try:
                 tao_du_lieu_mau("data_mau")
@@ -200,7 +239,7 @@ def run_app():
             except Exception as e:
                 print(f"[!] Quá trình sinh dữ liệu thất bại: {e}")
 
-        elif chon == "14":
+        elif chon == "15":
             print("\n--- KHÔI PHỤC DỮ LIỆU GỐC (MÔI TRƯỜNG PROD) ---")
             try:
                 hs.db_folder = "data"
@@ -210,10 +249,17 @@ def run_app():
                 print(f"[!] Quá trình khôi phục thất bại: {e}")
 
         elif chon == "0":
-            print("\n[*] Đã kết thúc chương trình. Tạm biệt!")
-            break
-
+            print("\n1.Đăng xuất tài khoản hiện tại")
+            print("2. Tắt hoàn toàn hệ thống")
+            xac_nhan = input("Lựa chọn của bạn : ").strip()
+            if xac_nhan == "1":
+                tai_khoan_hien_tai = None
+                print("[*] Đã đăng xuất tài khoản thành công")
+                continue
+            else:
+                print("\n Kết thúc chương trình. Tạm biệt!!!")
+                break 
         else:
-            print("\n[!] Lựa chọn không hợp lệ, vui lòng chọn từ 0 đến 14.")
+            print("\n[!] Lựa chọn không hợp lệ, vui lòng chọn từ 0 đến 15.")
             
         input("\n... Nhấn Enter để tiếp tục ...")

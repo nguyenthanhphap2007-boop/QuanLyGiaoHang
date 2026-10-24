@@ -1,92 +1,92 @@
 [
     {
         "ma_nhan_vien": "NV01",
-        "ten_nhan_vien": "Lý Nguyên Hiền",
+        "ten_nhan_vien": "Lý Hoàng Ngữ",
         "so_don_dang_giao": 3,
-        "gioi_han_don_hang": 7
-    },
-    {
-        "ma_nhan_vien": "NV02",
-        "ten_nhan_vien": "Lý Nhã Văn",
-        "so_don_dang_giao": 3,
-        "gioi_han_don_hang": 6
-    },
-    {
-        "ma_nhan_vien": "NV03",
-        "ten_nhan_vien": "Phạm Duy Dũng",
-        "so_don_dang_giao": 3,
-        "gioi_han_don_hang": 4
-    },
-    {
-        "ma_nhan_vien": "NV04",
-        "ten_nhan_vien": "Nguyễn Khánh Anh",
-        "so_don_dang_giao": 0,
-        "gioi_han_don_hang": 5
-    },
-    {
-        "ma_nhan_vien": "NV05",
-        "ten_nhan_vien": "Trần Phong Nam",
-        "so_don_dang_giao": 3,
-        "gioi_han_don_hang": 6
-    },
-    {
-        "ma_nhan_vien": "NV06",
-        "ten_nhan_vien": "Nguyễn Ngọc Hòa",
-        "so_don_dang_giao": 1,
-        "gioi_han_don_hang": 6
-    },
-    {
-        "ma_nhan_vien": "NV07",
-        "ten_nhan_vien": "Trần Vân Dũng",
-        "so_don_dang_giao": 1,
         "gioi_han_don_hang": 8
     },
     {
-        "ma_nhan_vien": "NV08",
-        "ten_nhan_vien": "Nguyễn Phương Chiến",
-        "so_don_dang_giao": 1,
-        "gioi_han_don_hang": 5
-    },
-    {
-        "ma_nhan_vien": "NV09",
-        "ten_nhan_vien": "Lê Như Hải",
+        "ma_nhan_vien": "NV02",
+        "ten_nhan_vien": "Võ Ái Dũng",
         "so_don_dang_giao": 2,
         "gioi_han_don_hang": 8
     },
     {
-        "ma_nhan_vien": "NV10",
-        "ten_nhan_vien": "Hoàng Ngọc Anh",
-        "so_don_dang_giao": 1,
-        "gioi_han_don_hang": 4
-    },
-    {
-        "ma_nhan_vien": "NV11",
-        "ten_nhan_vien": "Nguyễn Quang Đức",
-        "so_don_dang_giao": 1,
+        "ma_nhan_vien": "NV03",
+        "ten_nhan_vien": "Võ Ái Hòa",
+        "so_don_dang_giao": 0,
         "gioi_han_don_hang": 6
     },
     {
-        "ma_nhan_vien": "NV12",
-        "ten_nhan_vien": "Vũ Nhã Khôi",
-        "so_don_dang_giao": 1,
+        "ma_nhan_vien": "NV04",
+        "ten_nhan_vien": "Trần Vân Kiệt",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV05",
+        "ten_nhan_vien": "Phan Thiện Kiệt",
+        "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV06",
+        "ten_nhan_vien": "Nguyễn Thiện Long",
+        "so_don_dang_giao": 3,
         "gioi_han_don_hang": 7
     },
     {
-        "ma_nhan_vien": "NV13",
-        "ten_nhan_vien": "Lý Thảo Hòa",
+        "ma_nhan_vien": "NV07",
+        "ten_nhan_vien": "Phan Quang Dũng",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 7
+    },
+    {
+        "ma_nhan_vien": "NV08",
+        "ten_nhan_vien": "Lê Thiện Hiền",
         "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 4
+    },
+    {
+        "ma_nhan_vien": "NV09",
+        "ten_nhan_vien": "Phan Ngọc Tuấn",
+        "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV10",
+        "ten_nhan_vien": "Hoàng Đức Khánh",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 7
+    },
+    {
+        "ma_nhan_vien": "NV11",
+        "ten_nhan_vien": "Trần Hữu Ngữ",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV12",
+        "ten_nhan_vien": "Huỳnh Nhã Hải",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV13",
+        "ten_nhan_vien": "Võ Hải Phúc",
+        "so_don_dang_giao": 3,
         "gioi_han_don_hang": 7
     },
     {
         "ma_nhan_vien": "NV14",
-        "ten_nhan_vien": "Lê Đức Kiên",
-        "so_don_dang_giao": 0,
-        "gioi_han_don_hang": 7
+        "ten_nhan_vien": "Vũ Phong Toàn",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 8
     },
     {
         "ma_nhan_vien": "NV15",
-        "ten_nhan_vien": "Nguyễn Tuấn Khôi",
-        "so_don_dang_giao": 1,
-        "gioi_han_don_hang": 5
+        "ten_nhan_vien": "Hoàng Hoàng Kiên",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 4
     }
 ]

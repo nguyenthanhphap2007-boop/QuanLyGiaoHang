@@ -131,11 +131,16 @@ def tao_mat_khau_ngau_nhien():
 
 def tao_tai_khoan_ngau_nhien(so_luong =10 ):
     ds = []
-    for _ in range(1,so_luong+1):
+    ten_da_dung = set()
+    while len(ds) < so_luong:
         ten_tai_khoan = random.choice(TEN_LIST)
+        if ten_tai_khoan in ten_da_dung :
+            continue
+        ten_da_dung.add(ten_tai_khoan)
         mat_khau = tao_mat_khau_ngau_nhien()
         quyen_truy_cap = random.choice([QuyenTruyCap.NHAN_VIEN]*9+[QuyenTruyCap.ADMIN]*1)
         ds.append(TaiKhoan(ten_tai_khoan,mat_khau,quyen_truy_cap).to_dict())
+    return ds
 
 
 
@@ -145,6 +150,7 @@ def tao_du_lieu_mau(thu_muc="data_mau"):
     nv_data_sample = tao_nhan_vien_ngau_nhien(15)
     sp_data_sample = tao_san_pham_ngau_nhien(50)
     dh_data_sample = tao_don_hang_ngau_nhien(50, kh_data_sample, sp_data_sample, nv_data_sample)
+    tk_data_sample = tao_tai_khoan_ngau_nhien(10)
 
     with open(f"{thu_muc}/khach_hang.json", "w", encoding="utf-8") as f:
         json.dump(kh_data_sample, f, ensure_ascii=False, indent=4)
@@ -154,3 +160,5 @@ def tao_du_lieu_mau(thu_muc="data_mau"):
         json.dump(nv_data_sample, f, ensure_ascii=False, indent=4)
     with open(f"{thu_muc}/don_hang.json", "w", encoding="utf-8") as f:
         json.dump(dh_data_sample, f, ensure_ascii=False, indent=4)
+    with open(f"{thu_muc}/tai_khoan.json","w",encoding = "utf-8") as f:
+        json.dump(tk_data_sample,f,ensure_ascii=False, indent=4)

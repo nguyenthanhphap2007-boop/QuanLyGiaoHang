@@ -1,0 +1,52 @@
+[
+    {
+        "ten_dang_nhap": "Pháp",
+        "mat_khau": "Thanh@132phap",
+        "quyen_truy_cap": "Quản trị viên"
+    },
+    {
+        "ten_dang_nhap": "quanly_kho",
+        "mat_khau": "Admin@2026",
+        "quyen_truy_cap": "Quản trị viên"
+    },
+    {
+        "ten_dang_nhap": "quanly_nhansu",
+        "mat_khau": "Admin@2026",
+        "quyen_truy_cap": "Quản trị viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien01",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien02",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien03",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien04",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien05",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien06",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    },
+    {
+        "ten_dang_nhap": "nhanvien07",
+        "mat_khau": "NhanVien@123",
+        "quyen_truy_cap": "Nhân viên"
+    }
+]

@@ -128,9 +128,9 @@ class HeThongQuanLy:
 
             # TaiKhoan
             for tk in self.doc_danh_sach("tai_khoan"):
-                self.__danh_sach_tai_khoan.append(TaiKhoan(tk["ten_tai_khoan"],tk["mat_khau"],tk["quyen_truy_cap"]))
+                self.__danh_sach_tai_khoan.append(TaiKhoan(tk["ten_dang_nhap"],tk["mat_khau"],tk["quyen_truy_cap"]))
             if not self.__danh_sach_tai_khoan:
-                self.__danh_sach_tai_khoan.append("Pháp","Thanh@132phap",QuyenTruyCap.ADMIN)
+                self.__danh_sach_tai_khoan.append(TaiKhoan("Pháp","Thanh@132phap",QuyenTruyCap.ADMIN))
 
         except (KeyError, TypeError, AttributeError) as e:
             raise ValueError(f"[!] Lỗi: Dữ liệu trong file bị thiếu hoặc sai trường dữ liệu ({type(e).__name__}: {e})")
@@ -138,9 +138,9 @@ class HeThongQuanLy:
     # hàm xác thực tài khoản đăng nhập
     def dang_nhap(self,ten_tai_khoan:str,mat_khau:str)->TaiKhoan:
         for tk in self.__danh_sach_tai_khoan:
-            if tk.ten_dang_nhap == ten_tai_khoan and tk.mat_khau == mat_khau:
+            if tk.ten_dang_nhap == ten_tai_khoan.strip() and tk.mat_khau == mat_khau.strip():
                 return tk 
-        raise ValueError("[!] Lỗi : tên tài khoản hoặc mật khẩu bị sai ")
+        raise ValueError(f"[!] Lỗi : tên tài khoản {ten_tai_khoan} hoặc mật khẩu {mat_khau} bị sai ")
 
     # hàm thay đổi mật khẩu 
     def thay_doi_mat_khau(self,ten_tai_khoan:str,mat_khau_cu:str,mat_khau_moi:str)->str:
@@ -180,7 +180,38 @@ class HeThongQuanLy:
         self.__danh_sach_don_hang.append(don_hang)
         self.luu_du_lieu()
         return f"[->] Đã thêm đơn hàng {don_hang.ma_don_hang} thành công"
+    
+    def them_tai_khoan(self, tai_khoan: TaiKhoan) -> str:
+        for tk in self.__danh_sach_tai_khoan:
+            if tk.ten_dang_nhap == tai_khoan.ten_dang_nhap:
+                raise ValueError(f"[!] Lỗi : Tên đăng nhập '{tai_khoan.ten_dang_nhap}' đã tồn tại, không thể thêm.")
+        
+        self.__danh_sach_tai_khoan.append(tai_khoan)
+        self.luu_du_lieu()
+        return f"[->] Đã thêm tài khoản tên đăng nhập {tai_khoan.ten_dang_nhap} thành công"
 
+    def tim_tai_khoan_theo_ten(self, ten_dang_nhap: str) -> TaiKhoan:
+        ten = ten_dang_nhap.strip()
+        if ten == "":
+            raise ValueError("[!] Lỗi : Tên đăng nhập rỗng, không thể tìm kiếm.")
+            
+        for tk in self.__danh_sach_tai_khoan:
+            if tk.ten_dang_nhap == ten:
+                return tk
+        raise ValueError(f"[!] Lỗi : Không tìm thấy tài khoản '{ten}' trong hệ thống.")
+        
+    def xoa_tai_khoan(self, ten_dang_nhap: str) -> str:
+        # Bước 1: Gọi hàm tìm kiếm. Nếu không thấy, hàm tìm kiếm sẽ tự raise ValueError chặn lỗi
+        tai_khoan_can_xoa = self.tim_tai_khoan_theo_ten(ten_dang_nhap)
+        
+        # Bước 2: Trực tiếp xóa đối tượng khỏi danh sách
+        self.__danh_sach_tai_khoan.remove(tai_khoan_can_xoa)
+        self.luu_du_lieu()
+        
+        return f"[->] Đã xóa thành công tài khoản: {ten_dang_nhap}"
+
+
+    
     def them_khach_hang(self, khach_hang: KhachHang) -> str:
         for kh in self.__danh_sach_khach_hang:
             if kh.ma_khach_hang.lower() == khach_hang.ma_khach_hang.lower():

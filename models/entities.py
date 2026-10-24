@@ -550,6 +550,13 @@ class TaiKhoan:
             "quyen_truy_cap":self.__quyen_truy_cap.value
         }
 
+    def xuat_thong_tin_tai_khoan(self):
+        return (
+            f"Tên đăng nhập : {self.ten_dang_nhap}\n"
+            f"Mật khẩu : {self.mat_khau}\n"
+            f"Quyền truy cập : {self.quyen_truy_cap.value}\n"
+        )
+
     
 
         
