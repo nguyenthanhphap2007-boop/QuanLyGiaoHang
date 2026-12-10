@@ -1,0 +1,62 @@
+[
+    {
+        "ma_nhan_vien": "NV01",
+        "ten_nhan_vien": "Trần Tiến",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV02",
+        "ten_nhan_vien": "Lê Phát",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 3
+    },
+    {
+        "ma_nhan_vien": "NV03",
+        "ten_nhan_vien": "Đỗ Mạnh",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV04",
+        "ten_nhan_vien": "Phạm Vũ",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 4
+    },
+    {
+        "ma_nhan_vien": "NV05",
+        "ten_nhan_vien": "Nguyễn Tuấn",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV06",
+        "ten_nhan_vien": "Đinh Bằng",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV07",
+        "ten_nhan_vien": "Hoàng Sang",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 4
+    },
+    {
+        "ma_nhan_vien": "NV08",
+        "ten_nhan_vien": "Vũ Đạt",
+        "so_don_dang_giao": 2,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV09",
+        "ten_nhan_vien": "Trịnh Phát",
+        "so_don_dang_giao": 4,
+        "gioi_han_don_hang": 3
+    },
+    {
+        "ma_nhan_vien": "NV10",
+        "ten_nhan_vien": "Lý Hùng",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 7
+    }
+]

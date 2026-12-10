@@ -1,0 +1,12 @@
+[
+    {
+        "ten_dang_nhap": "ThanhPhap",
+        "mat_khau_hash": "79ac6de0aa48d1723142a8ddd0ada798$3a7a5db29cd6b3c8abcf7ae2408bc4c82ae70b8e508b220cca282962080006ba",
+        "quyen_truy_cap": "Quản trị viên"
+    },
+    {
+        "ten_dang_nhap": "ThuyAn",
+        "mat_khau_hash": "4d5e044962c326e9e68ceb3a54acf2d4$8d1a8c679e3494c015bb16723c82770dfaf03dabd85c5b43b358aff959bce354",
+        "quyen_truy_cap": "Nhân viên"
+    }
+]

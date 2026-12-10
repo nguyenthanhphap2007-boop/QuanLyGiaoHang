@@ -1,0 +1,92 @@
+[
+    {
+        "ma_nhan_vien": "NV01",
+        "ten_nhan_vien": "Lê Nhã Hiền",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV02",
+        "ten_nhan_vien": "Lý Phương Bách",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV03",
+        "ten_nhan_vien": "Hoàng An Bách",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV04",
+        "ten_nhan_vien": "Lê Khánh Hiền",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV05",
+        "ten_nhan_vien": "Phan Đức Toàn",
+        "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 5
+    },
+    {
+        "ma_nhan_vien": "NV06",
+        "ten_nhan_vien": "Võ Vân Kiệt",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV07",
+        "ten_nhan_vien": "Huỳnh Tuấn Khánh",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV08",
+        "ten_nhan_vien": "Võ Minh Kiệt",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV09",
+        "ten_nhan_vien": "Hoàng Minh Quân",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV10",
+        "ten_nhan_vien": "Phạm An Tuấn",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV11",
+        "ten_nhan_vien": "Nguyễn Minh Khánh",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 4
+    },
+    {
+        "ma_nhan_vien": "NV12",
+        "ten_nhan_vien": "Trần Phong Văn",
+        "so_don_dang_giao": 1,
+        "gioi_han_don_hang": 8
+    },
+    {
+        "ma_nhan_vien": "NV13",
+        "ten_nhan_vien": "Phạm Duy Tuấn",
+        "so_don_dang_giao": 3,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV14",
+        "ten_nhan_vien": "Võ Ái Ngữ",
+        "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 6
+    },
+    {
+        "ma_nhan_vien": "NV15",
+        "ten_nhan_vien": "Phan An Ngữ",
+        "so_don_dang_giao": 0,
+        "gioi_han_don_hang": 7
+    }
+]

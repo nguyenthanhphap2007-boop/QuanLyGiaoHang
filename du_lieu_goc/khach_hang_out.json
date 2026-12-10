@@ -1,0 +1,62 @@
+[
+    {
+        "ma_khach_hang": "KH001",
+        "ten_khach_hang": "Nguyễn Văn An",
+        "so_dien_thoai": "0901234501",
+        "dia_chi": "12 Nguyễn Trãi,Thành phố Hà Nội"
+    },
+    {
+        "ma_khach_hang": "KH002",
+        "ten_khach_hang": "Trần Thị Bình",
+        "so_dien_thoai": "0908762948",
+        "dia_chi": "45 Lê Lợi,Thành phố Hồ Chí Minh"
+    },
+    {
+        "ma_khach_hang": "KH003",
+        "ten_khach_hang": "Lê Quang Cường",
+        "so_dien_thoai": "0907352388",
+        "dia_chi": "78 Bạch Đằng,Thành phố Đà Nẵng"
+    },
+    {
+        "ma_khach_hang": "KH004",
+        "ten_khach_hang": "Phạm Thùy Dung",
+        "so_dien_thoai": "0507863416",
+        "dia_chi": "102 Đường 30/4,Thành phố Cần Thơ"
+    },
+    {
+        "ma_khach_hang": "KH005",
+        "ten_khach_hang": "Vũ Anh Đức",
+        "so_dien_thoai": "0757445567",
+        "dia_chi": "25 Lạch Tray,Thành phố Hải Phòng"
+    },
+    {
+        "ma_khach_hang": "KH006",
+        "ten_khach_hang": "Hoàng Khắc Em",
+        "so_dien_thoai": "0377569811",
+        "dia_chi": "15 Đại lộ Bình Dương,Tỉnh Bình Dương"
+    },
+    {
+        "ma_khach_hang": "KH007",
+        "ten_khach_hang": "Đinh Bích Hà",
+        "so_dien_thoai": "0856778899",
+        "dia_chi": "89 Phạm Văn Thuận,Tỉnh Đồng Nai"
+    },
+    {
+        "ma_khach_hang": "KH008",
+        "ten_khach_hang": "Bùi Xuân Hải",
+        "so_dien_thoai": "0567132510",
+        "dia_chi": "34 Trần Hưng Đạo,Tỉnh Bà Rịa - Vũng Tàu"
+    },
+    {
+        "ma_khach_hang": "KH009",
+        "ten_khach_hang": "Ngô Mai Lan",
+        "so_dien_thoai": "0576983512",
+        "dia_chi": "56 Phan Đình Phùng,Tỉnh Lâm Đồng"
+    },
+    {
+        "ma_khach_hang": "KH010",
+        "ten_khach_hang": "Đoàn Thanh Kiên",
+        "so_dien_thoai": "0849736426",
+        "dia_chi": "210 Trần Phú,Tỉnh Khánh Hòa"
+    }
+]

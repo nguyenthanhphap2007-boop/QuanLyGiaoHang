@@ -1,0 +1,108 @@
+[
+    {
+        "ma_san_pham": "SP01",
+        "ten_san_pham": "Bình thủy tinh",
+        "gia_ban": 100000.0,
+        "trong_luong": 1.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP02",
+        "ten_san_pham": "Điện thoại iPhone 15",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP03",
+        "ten_san_pham": "Laptop Alienware",
+        "gia_ban": 45000000.0,
+        "trong_luong": 3.2,
+        "dac_tinh": [
+            "DacTinhDeVo",
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP04",
+        "ten_san_pham": "Sách Giáo Khoa",
+        "gia_ban": 150000.0,
+        "trong_luong": 1.0,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP05",
+        "ten_san_pham": "Tivi OLED 55 Inch",
+        "gia_ban": 18000000.0,
+        "trong_luong": 12.0,
+        "dac_tinh": [
+            "DacTinhDeVo",
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP06",
+        "ten_san_pham": "Quần áo thun",
+        "gia_ban": 250000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP07",
+        "ten_san_pham": "Tranh kính treo tường",
+        "gia_ban": 800000.0,
+        "trong_luong": 2.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP08",
+        "ten_san_pham": "Đồng hồ Thụy Sĩ",
+        "gia_ban": 12000000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP09",
+        "ten_san_pham": "Gấu bông lớn",
+        "gia_ban": 350000.0,
+        "trong_luong": 2.0,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP10",
+        "ten_san_pham": "Rượu vang Pháp",
+        "gia_ban": 1500000.0,
+        "trong_luong": 1.8,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP11",
+        "ten_san_pham": "LapTop Dell",
+        "gia_ban": 200000000.0,
+        "trong_luong": 5.0,
+        "dac_tinh": [
+            "DacTinhDeVo",
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP12",
+        "ten_san_pham": "Tai nghe không dây greend",
+        "gia_ban": 50000000.0,
+        "trong_luong": 1.2,
+        "dac_tinh": [
+            "DacTinhDeVo",
+            "DacTinhGiaTriCao"
+        ]
+    }
+]

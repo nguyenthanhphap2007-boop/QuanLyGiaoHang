@@ -1,5 +1,7 @@
 # main.py
-from ui.console import run_app
-
+from giao_dien.gui import GiaoDienChinh 
+import tkinter as tk
 if __name__ == "__main__":
-    run_app()
+    root = tk.Tk()
+    app = GiaoDienChinh(root)
+    root.mainloop()

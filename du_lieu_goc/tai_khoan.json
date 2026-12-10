@@ -1,0 +1,17 @@
+[
+   {
+    "ten_dang_nhap": "ThanhPhap",
+    "mat_khau": "Thanhphap123@321",
+    "quyen_truy_cap": "Quản trị viên"
+   },
+   {
+    "ten_dang_nhap": "ThuyAn",
+    "mat_khau": "Thuyan123@321",
+    "quyen_truy_cap": "Quản trị viên"
+   },
+   {
+    "ten_dang_nhap": "ThienAn",
+    "mat_khau": "Thienan123@321",
+    "quyen_truy_cap": "Quản trị viên"
+   }
+]

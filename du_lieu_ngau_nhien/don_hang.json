@@ -1,0 +1,1716 @@
+[
+    {
+        "ma_don_hang": "DH001",
+        "ma_khach_hang": "KH027",
+        "khoang_cach": 7.0,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP26",
+                "so_luong": 5,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP26",
+                "so_luong": 4,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-14T06:53:56",
+        "lich_su": [
+            [
+                "2026-10-14T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-14T10:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH002",
+        "ma_khach_hang": "KH016",
+        "khoang_cach": 13.4,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP34",
+                "so_luong": 5,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV07",
+        "trang_thai": "Giao thành công",
+        "ngay_tao": "2026-10-24T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-24T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-24T06:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-24T09:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-25T13:34:56",
+                "Giao thành công"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH003",
+        "ma_khach_hang": "KH008",
+        "khoang_cach": 28.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP16",
+                "so_luong": 1,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP44",
+                "so_luong": 5,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV06",
+        "trang_thai": "Giao thành công",
+        "ngay_tao": "2026-10-21T07:53:56",
+        "lich_su": [
+            [
+                "2026-10-21T07:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-21T09:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-21T11:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-23T17:22:56",
+                "Giao thành công"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH004",
+        "ma_khach_hang": "KH033",
+        "khoang_cach": 22.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP06",
+                "so_luong": 4,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-09-25T09:53:56",
+        "lich_su": [
+            [
+                "2026-09-25T09:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH005",
+        "ma_khach_hang": "KH039",
+        "khoang_cach": 15.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP13",
+                "so_luong": 5,
+                "don_gia": 500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP37",
+                "so_luong": 5,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-09-25T06:53:56",
+        "lich_su": [
+            [
+                "2026-09-25T06:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH006",
+        "ma_khach_hang": "KH034",
+        "khoang_cach": 11.6,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP10",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP41",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-11T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-11T03:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH007",
+        "ma_khach_hang": "KH035",
+        "khoang_cach": 2.9,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP11",
+                "so_luong": 2,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP32",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-04T23:53:56",
+        "lich_su": [
+            [
+                "2026-10-04T23:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH008",
+        "ma_khach_hang": "KH023",
+        "khoang_cach": 19.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP02",
+                "so_luong": 3,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV05",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-09-28T06:53:56",
+        "lich_su": [
+            [
+                "2026-09-28T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-28T09:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-28T12:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH009",
+        "ma_khach_hang": "KH037",
+        "khoang_cach": 27.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP30",
+                "so_luong": 2,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP23",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP29",
+                "so_luong": 4,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã xác nhận",
+        "ngay_tao": "2026-10-20T08:53:56",
+        "lich_su": [
+            [
+                "2026-10-20T08:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-20T10:53:56",
+                "Đã xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH010",
+        "ma_khach_hang": "KH011",
+        "khoang_cach": 26.0,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP32",
+                "so_luong": 2,
+                "don_gia": 500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP26",
+                "so_luong": 2,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-09-26T00:53:56",
+        "lich_su": [
+            [
+                "2026-09-26T00:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH011",
+        "ma_khach_hang": "KH034",
+        "khoang_cach": 17.7,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP17",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV02",
+        "trang_thai": "Giao thành công",
+        "ngay_tao": "2026-09-29T03:53:56",
+        "lich_su": [
+            [
+                "2026-09-29T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-29T08:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-29T10:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-02T12:07:56",
+                "Giao thành công"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH012",
+        "ma_khach_hang": "KH049",
+        "khoang_cach": 5.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP04",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP18",
+                "so_luong": 1,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV10",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-10-18T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-18T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-18T04:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-18T06:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH013",
+        "ma_khach_hang": "KH047",
+        "khoang_cach": 21.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP11",
+                "so_luong": 5,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV08",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-04T06:53:56",
+        "lich_su": [
+            [
+                "2026-10-04T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-04T09:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-04T10:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-06T12:14:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH014",
+        "ma_khach_hang": "KH031",
+        "khoang_cach": 17.6,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP44",
+                "so_luong": 5,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP31",
+                "so_luong": 1,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP41",
+                "so_luong": 4,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV10",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-21T22:53:56",
+        "lich_su": [
+            [
+                "2026-10-21T22:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-22T02:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-22T07:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-24T15:19:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH015",
+        "ma_khach_hang": "KH023",
+        "khoang_cach": 17.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP22",
+                "so_luong": 4,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP12",
+                "so_luong": 4,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP17",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV08",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-13T23:53:56",
+        "lich_su": [
+            [
+                "2026-10-13T23:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-14T00:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-14T03:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-16T07:03:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH016",
+        "ma_khach_hang": "KH043",
+        "khoang_cach": 13.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP38",
+                "so_luong": 2,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV14",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-09-26T03:53:56",
+        "lich_su": [
+            [
+                "2026-09-26T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-26T08:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-26T12:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH017",
+        "ma_khach_hang": "KH010",
+        "khoang_cach": 10.9,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP16",
+                "so_luong": 2,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-05T05:53:56",
+        "lich_su": [
+            [
+                "2026-10-05T05:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-05T06:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH018",
+        "ma_khach_hang": "KH039",
+        "khoang_cach": 4.4,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP26",
+                "so_luong": 2,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP10",
+                "so_luong": 4,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP20",
+                "so_luong": 5,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV15",
+        "trang_thai": "Giao thành công",
+        "ngay_tao": "2026-10-23T06:53:56",
+        "lich_su": [
+            [
+                "2026-10-23T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-23T10:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-23T14:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-25T22:51:56",
+                "Giao thành công"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH019",
+        "ma_khach_hang": "KH043",
+        "khoang_cach": 11.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP48",
+                "so_luong": 1,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-21T01:53:56",
+        "lich_su": [
+            [
+                "2026-10-21T01:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH020",
+        "ma_khach_hang": "KH041",
+        "khoang_cach": 12.3,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP33",
+                "so_luong": 5,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV15",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-10-19T08:53:56",
+        "lich_su": [
+            [
+                "2026-10-19T08:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-19T12:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-19T13:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH021",
+        "ma_khach_hang": "KH035",
+        "khoang_cach": 26.1,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP03",
+                "so_luong": 1,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-03T00:53:56",
+        "lich_su": [
+            [
+                "2026-10-03T00:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-03T05:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH022",
+        "ma_khach_hang": "KH040",
+        "khoang_cach": 16.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP01",
+                "so_luong": 3,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP45",
+                "so_luong": 1,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-14T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-14T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-14T06:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH023",
+        "ma_khach_hang": "KH045",
+        "khoang_cach": 17.0,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP23",
+                "so_luong": 3,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-24T01:53:56",
+        "lich_su": [
+            [
+                "2026-10-24T01:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH024",
+        "ma_khach_hang": "KH013",
+        "khoang_cach": 20.3,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP03",
+                "so_luong": 2,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV06",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-09T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-09T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-09T08:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-09T13:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-11T01:52:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH025",
+        "ma_khach_hang": "KH004",
+        "khoang_cach": 2.1,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP30",
+                "so_luong": 5,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP07",
+                "so_luong": 4,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-11T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-11T02:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH026",
+        "ma_khach_hang": "KH007",
+        "khoang_cach": 29.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP33",
+                "so_luong": 2,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP25",
+                "so_luong": 1,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP11",
+                "so_luong": 3,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-01T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-01T02:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH027",
+        "ma_khach_hang": "KH029",
+        "khoang_cach": 28.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP33",
+                "so_luong": 2,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV02",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-09-30T01:53:56",
+        "lich_su": [
+            [
+                "2026-09-30T01:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-30T03:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-30T08:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-02T19:16:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH028",
+        "ma_khach_hang": "KH043",
+        "khoang_cach": 1.4,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP09",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP01",
+                "so_luong": 5,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP49",
+                "so_luong": 2,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-04T22:53:56",
+        "lich_su": [
+            [
+                "2026-10-04T22:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH029",
+        "ma_khach_hang": "KH015",
+        "khoang_cach": 12.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP30",
+                "so_luong": 1,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-23T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-23T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-23T03:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH030",
+        "ma_khach_hang": "KH014",
+        "khoang_cach": 28.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP50",
+                "so_luong": 3,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP18",
+                "so_luong": 3,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-09-26T00:53:56",
+        "lich_su": [
+            [
+                "2026-09-26T00:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH031",
+        "ma_khach_hang": "KH022",
+        "khoang_cach": 5.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP06",
+                "so_luong": 5,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP01",
+                "so_luong": 1,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã xác nhận",
+        "ngay_tao": "2026-10-19T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-19T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-19T08:53:56",
+                "Đã xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH032",
+        "ma_khach_hang": "KH030",
+        "khoang_cach": 15.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP34",
+                "so_luong": 1,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-09-27T06:53:56",
+        "lich_su": [
+            [
+                "2026-09-27T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-27T11:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH033",
+        "ma_khach_hang": "KH026",
+        "khoang_cach": 13.9,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP32",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP28",
+                "so_luong": 5,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP01",
+                "so_luong": 5,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-06T23:53:56",
+        "lich_su": [
+            [
+                "2026-10-06T23:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH034",
+        "ma_khach_hang": "KH002",
+        "khoang_cach": 6.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP10",
+                "so_luong": 3,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-09-30T02:53:56",
+        "lich_su": [
+            [
+                "2026-09-30T02:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH035",
+        "ma_khach_hang": "KH044",
+        "khoang_cach": 12.0,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP45",
+                "so_luong": 5,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-09-28T09:53:56",
+        "lich_su": [
+            [
+                "2026-09-28T09:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-28T13:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH036",
+        "ma_khach_hang": "KH023",
+        "khoang_cach": 12.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP09",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-20T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-20T03:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-20T05:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH037",
+        "ma_khach_hang": "KH047",
+        "khoang_cach": 1.6,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP41",
+                "so_luong": 5,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV02",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-10-18T08:53:56",
+        "lich_su": [
+            [
+                "2026-10-18T08:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-18T10:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-18T13:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH038",
+        "ma_khach_hang": "KH009",
+        "khoang_cach": 21.9,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP32",
+                "so_luong": 2,
+                "don_gia": 500000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP20",
+                "so_luong": 4,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP01",
+                "so_luong": 4,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV04",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-09-30T06:53:56",
+        "lich_su": [
+            [
+                "2026-09-30T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-30T10:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-30T11:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH039",
+        "ma_khach_hang": "KH021",
+        "khoang_cach": 26.8,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP14",
+                "so_luong": 4,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP47",
+                "so_luong": 1,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP27",
+                "so_luong": 2,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV01",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-22T06:53:56",
+        "lich_su": [
+            [
+                "2026-10-22T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-22T07:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-22T09:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-25T11:37:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH040",
+        "ma_khach_hang": "KH015",
+        "khoang_cach": 16.7,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP12",
+                "so_luong": 2,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP24",
+                "so_luong": 2,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-09-28T07:53:56",
+        "lich_su": [
+            [
+                "2026-09-28T07:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-28T09:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH041",
+        "ma_khach_hang": "KH004",
+        "khoang_cach": 17.2,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP20",
+                "so_luong": 1,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP25",
+                "so_luong": 3,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP29",
+                "so_luong": 2,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV08",
+        "trang_thai": "Giao thành công",
+        "ngay_tao": "2026-09-30T02:53:56",
+        "lich_su": [
+            [
+                "2026-09-30T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-30T07:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-30T09:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-03T12:01:56",
+                "Giao thành công"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH042",
+        "ma_khach_hang": "KH008",
+        "khoang_cach": 19.9,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP19",
+                "so_luong": 3,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP29",
+                "so_luong": 3,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV02",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-10-09T23:53:56",
+        "lich_su": [
+            [
+                "2026-10-09T23:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-10T04:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-10T06:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH043",
+        "ma_khach_hang": "KH002",
+        "khoang_cach": 6.7,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP15",
+                "so_luong": 5,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP42",
+                "so_luong": 2,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã xác nhận",
+        "ngay_tao": "2026-10-21T00:53:56",
+        "lich_su": [
+            [
+                "2026-10-21T00:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-21T01:53:56",
+                "Đã xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH044",
+        "ma_khach_hang": "KH006",
+        "khoang_cach": 8.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP06",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 25000.0
+            }
+        ],
+        "ma_nhan_vien": "NV05",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-09-29T02:53:56",
+        "lich_su": [
+            [
+                "2026-09-29T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-29T03:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-29T08:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH045",
+        "ma_khach_hang": "KH034",
+        "khoang_cach": 24.3,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP07",
+                "so_luong": 5,
+                "don_gia": 25000000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP36",
+                "so_luong": 1,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP31",
+                "so_luong": 5,
+                "don_gia": 4500000.0,
+                "trong_luong": 0.2,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV06",
+        "trang_thai": "Đang giao",
+        "ngay_tao": "2026-09-25T04:53:56",
+        "lich_su": [
+            [
+                "2026-09-25T04:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-25T09:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-25T10:53:56",
+                "Đang giao"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH046",
+        "ma_khach_hang": "KH004",
+        "khoang_cach": 16.5,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP25",
+                "so_luong": 5,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 25000.0
+            },
+            {
+                "ma_san_pham": "SP45",
+                "so_luong": 1,
+                "don_gia": 15000000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP04",
+                "so_luong": 1,
+                "don_gia": 500000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV02",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-10-01T04:53:56",
+        "lich_su": [
+            [
+                "2026-10-01T04:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-01T07:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-10-01T10:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-10-03T19:39:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH047",
+        "ma_khach_hang": "KH039",
+        "khoang_cach": 18.0,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP16",
+                "so_luong": 5,
+                "don_gia": 1200000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP35",
+                "so_luong": 5,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            },
+            {
+                "ma_san_pham": "SP33",
+                "so_luong": 1,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Chờ xác nhận",
+        "ngay_tao": "2026-10-04T03:53:56",
+        "lich_su": [
+            [
+                "2026-10-04T03:53:56",
+                "Chờ xác nhận"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH048",
+        "ma_khach_hang": "KH020",
+        "khoang_cach": 20.4,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP26",
+                "so_luong": 5,
+                "don_gia": 150000.0,
+                "trong_luong": 0.4,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": "NV11",
+        "trang_thai": "Hoàn trả",
+        "ngay_tao": "2026-09-28T06:53:56",
+        "lich_su": [
+            [
+                "2026-09-28T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-09-28T08:53:56",
+                "Đã xác nhận"
+            ],
+            [
+                "2026-09-28T12:53:56",
+                "Đang giao"
+            ],
+            [
+                "2026-09-29T21:36:56",
+                "Hoàn trả"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH049",
+        "ma_khach_hang": "KH017",
+        "khoang_cach": 27.7,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP41",
+                "so_luong": 3,
+                "don_gia": 500000.0,
+                "trong_luong": 0.5,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-24T06:53:56",
+        "lich_su": [
+            [
+                "2026-10-24T06:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-24T11:53:56",
+                "Đã hủy"
+            ]
+        ]
+    },
+    {
+        "ma_don_hang": "DH050",
+        "ma_khach_hang": "KH043",
+        "khoang_cach": 21.6,
+        "danh_sach_san_pham": [
+            {
+                "ma_san_pham": "SP48",
+                "so_luong": 4,
+                "don_gia": 150000.0,
+                "trong_luong": 0.3,
+                "phu_phi": 0.0
+            }
+        ],
+        "ma_nhan_vien": null,
+        "trang_thai": "Đã hủy",
+        "ngay_tao": "2026-10-12T02:53:56",
+        "lich_su": [
+            [
+                "2026-10-12T02:53:56",
+                "Chờ xác nhận"
+            ],
+            [
+                "2026-10-12T05:53:56",
+                "Đã hủy"
+            ]
+        ]
+    }
+]

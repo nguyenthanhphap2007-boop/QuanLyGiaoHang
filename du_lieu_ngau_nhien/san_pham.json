@@ -1,0 +1,397 @@
+[
+    {
+        "ma_san_pham": "SP01",
+        "ten_san_pham": "Giày Model 184",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP02",
+        "ten_san_pham": "Sách Model 317",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP03",
+        "ten_san_pham": "Tivi Model 306",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP04",
+        "ten_san_pham": "Đồng hồ Model 354",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP05",
+        "ten_san_pham": "Balo Model 834",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP06",
+        "ten_san_pham": "Chuột Model 414",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP07",
+        "ten_san_pham": "Đồng hồ Model 273",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP08",
+        "ten_san_pham": "Đồng hồ Model 775",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.2,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP09",
+        "ten_san_pham": "Bàn phím Model 431",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP10",
+        "ten_san_pham": "Laptop Model 505",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP11",
+        "ten_san_pham": "Điện thoại Model 142",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP12",
+        "ten_san_pham": "Chuột Model 220",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP13",
+        "ten_san_pham": "Tai nghe Model 749",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP14",
+        "ten_san_pham": "Chuột Model 572",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP15",
+        "ten_san_pham": "Tai nghe Model 748",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP16",
+        "ten_san_pham": "Balo Model 270",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP17",
+        "ten_san_pham": "Chuột Model 616",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP18",
+        "ten_san_pham": "Tivi Model 128",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP19",
+        "ten_san_pham": "Tai nghe Model 330",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP20",
+        "ten_san_pham": "Tivi Model 334",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP21",
+        "ten_san_pham": "Tivi Model 936",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP22",
+        "ten_san_pham": "Đồng hồ Model 655",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP23",
+        "ten_san_pham": "Bàn phím Model 838",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP24",
+        "ten_san_pham": "Giày Model 137",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP25",
+        "ten_san_pham": "Balo Model 472",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP26",
+        "ten_san_pham": "Balo Model 309",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP27",
+        "ten_san_pham": "Tivi Model 822",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP28",
+        "ten_san_pham": "Chuột Model 700",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.2,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP29",
+        "ten_san_pham": "Chuột Model 286",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP30",
+        "ten_san_pham": "Giày Model 152",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.2,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP31",
+        "ten_san_pham": "Tai nghe Model 256",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.2,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP32",
+        "ten_san_pham": "Giày Model 420",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP33",
+        "ten_san_pham": "Tai nghe Model 863",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP34",
+        "ten_san_pham": "Giày Model 942",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP35",
+        "ten_san_pham": "Sách Model 930",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP36",
+        "ten_san_pham": "Bàn phím Model 269",
+        "gia_ban": 4500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP37",
+        "ten_san_pham": "Đồng hồ Model 275",
+        "gia_ban": 25000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP38",
+        "ten_san_pham": "Giày Model 605",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhDeVo",
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP39",
+        "ten_san_pham": "Tivi Model 332",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP40",
+        "ten_san_pham": "Tivi Model 681",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP41",
+        "ten_san_pham": "Đồng hồ Model 184",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP42",
+        "ten_san_pham": "Balo Model 675",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP43",
+        "ten_san_pham": "Chuột Model 516",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP44",
+        "ten_san_pham": "Điện thoại Model 440",
+        "gia_ban": 1200000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhDeVo"
+        ]
+    },
+    {
+        "ma_san_pham": "SP45",
+        "ten_san_pham": "Balo Model 437",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP46",
+        "ten_san_pham": "Tai nghe Model 201",
+        "gia_ban": 500000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP47",
+        "ten_san_pham": "Điện thoại Model 725",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.4,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP48",
+        "ten_san_pham": "Balo Model 799",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    },
+    {
+        "ma_san_pham": "SP49",
+        "ten_san_pham": "Tivi Model 215",
+        "gia_ban": 15000000.0,
+        "trong_luong": 0.5,
+        "dac_tinh": [
+            "DacTinhGiaTriCao"
+        ]
+    },
+    {
+        "ma_san_pham": "SP50",
+        "ten_san_pham": "Chuột Model 959",
+        "gia_ban": 150000.0,
+        "trong_luong": 0.3,
+        "dac_tinh": []
+    }
+]
